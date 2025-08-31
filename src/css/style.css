@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+body {
+     font-family: Manrope;
+     background-color: var(--cor-do-fundo);
+     color: var(--cor-do-texto);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height: 100vh;
+}
+
+.card {
+     background-color: var(--cor-do-card);
+     border-radius: 13px;
+     text-align: center;
+     width: 530px;
+     height: 360px;
+}
+.conteudo .advice-id {
+     font-weight: 750;
+     font-size: 16px;
+     letter-spacing: 4px;
+     padding-top: 50px;
+     color: var(--cor-do-botao);
+}
+
+.conteudo .advice-text {
+     font-size: 34px;
+     padding-top: 25px;
+     transform: scale(0.8, 0.8);
+}
+
+
+
+.card picture img {
+     margin-top: 15px;
+}
+
+.botao {
+     background-color: var(--cor-do-botao);
+     border-radius: 50%;
+     cursor: pointer;
+     width: 63px;
+     height: 62px;
+     transform: translateY(85%);
+}
+
+.botao:active {
+     background-color: var(--cor-do-botao);;
+     box-shadow: 0 0 10px var(--cor-do-botao);
+}

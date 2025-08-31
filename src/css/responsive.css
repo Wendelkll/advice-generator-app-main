@@ -1,0 +1,12 @@
+@media (max-width: 540px) {
+    .card {
+     width: 345px;
+     height: 360px;
+}
+
+    .conteudo .advice-text {
+     font-size: 28px;
+     transform: scale(0.8, 0.8);
+     padding-top: 22px;
+}
+}
